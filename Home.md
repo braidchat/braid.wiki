@@ -10,9 +10,9 @@ Since then, @jamesnvc and I (@rafd) have been using Braid internally and love it
 
 ## Background - Part 2
 
-Recently (early January 2016), there have been several discussions on the #clojurians Slack community about migrating away from Slack due to concerns about Slack not wanting to support large free communities (and no hope of having 4000 people pay $8/month). A recurring suggestion was for the community to develop their own clojure(script) based alternative.
+Recently (early January 2016), there have been several discussions on the #clojurians Slack community about migrating away from Slack due to concerns about Slack not wanting to support large free communities (and no hope of having 4000 people pay $8/month). A recurring suggestion was for the community to develop their own clojure(script)-based alternative.
 
-@jamesnvc and @rafd offered to open-source their client and to lead a community effort around developing it. Thus this project was born.
+@jamesnvc and @rafd offered to open-source their client and to lead a community effort around developing it. Thus the code was open-source and Braid was officially born.
 
 ## The Present
 
