@@ -31,3 +31,6 @@ As a result...
   - no active conversations = your screen is empty (vs. old messages showing)
   - conversations can have multiple tags (vs. settling on the 'best' room)
   - conversations can change tags over time (vs. maintaining a conversation in an inappropriate room)
+
+
+Martin has some great thoughts here: http://www.martinklepsch.org/chaf.html
