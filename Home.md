@@ -1,6 +1,6 @@
-Braid is a group chat application for teams and communities designed to promote productive conversations.
+Braid is an open-source group chat application for teams and communities designed to promote productive conversations.
 
-It is open-source, written in clojure(script) and developed by the clojure community.
+It is written in clojure(script) and developed by the clojure community.
 
 ## Background - Part 1
 
