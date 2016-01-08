@@ -4,7 +4,7 @@ It is written in clojure(script) and developed by the clojure community.
 
 ## Background - Part 1
 
-Braid started out as a weekend prototype to attempt to address shortcomings found with Slack/HipChat/IRC-like chat clients. (see <Motivation>) The end result was a chat application designed around conversations and tags instead of rooms, and looked like this: https://www.youtube.com/watch?v=pa2bUsChFqM
+Braid started out as a weekend prototype to attempt to address shortcomings found with Slack/HipChat/IRC-like chat clients. (see [Motivation](https://github.com/braidchat/braid/wiki/Motivation)) The end result was a chat application designed around conversations and tags instead of rooms, and looked like this: https://www.youtube.com/watch?v=pa2bUsChFqM
 
 Since then, @jamesnvc and I (@rafd) have been using Braid internally and love it. It's missing a lot of features and polish that Slack has, but the core conversation model is a much better experience.
 
