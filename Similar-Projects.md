@@ -19,6 +19,9 @@ http://discourse.org
 Loomio
 https://www.loomio.org/
 
+Apache Wave (nee Google Wave)
+https://incubator.apache.org/wave/
+
 ## Discussions
 
 https://news.ycombinator.com/item?id=9770322
