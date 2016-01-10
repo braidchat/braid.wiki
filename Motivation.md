@@ -20,14 +20,16 @@ Issues w/ the IRC model
 Braid Goals
  - encourage productive conversations
  - target audience: teams and online communities
- - allow for both real-time and async experiences 
+ - allow for both real-time and async experiences
     (ie. don't demand the group's full attention just to keep the conversation on track)
 
 Forums address some of these issues (but even threads still often have the tangent problem)... need to make threading easier, but this needs balance too (full threading results in fractal conversation, can also be difficult to follow)
 
-Braid's major changes are: 
+Braid's major changes are:
  - thinking with tags instead of rooms (similar to how Gmail thinks with tags vs folders);
  - per-topic conversations, instead of per-room chatter (similar to how you have Facebook comments on each post
+
+ [[images/braid-concept.png]]
 
 As a result...
 
