@@ -22,6 +22,9 @@ https://www.loomio.org/
 Apache Wave (nee Google Wave)
 https://incubator.apache.org/wave/
 
+Zulip
+https://zulip.org/
+
 ## Discussions
 
 https://news.ycombinator.com/item?id=9770322
@@ -32,6 +35,5 @@ https://news.ycombinator.com/item?id=10068943
 
 https://blog.okturtles.com/2015/11/five-open-source-slack-alternatives/
 
-https://zulip.org/
 http://www.mattermost.org/
 
