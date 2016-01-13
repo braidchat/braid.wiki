@@ -15,6 +15,7 @@ Issues w/ the IRC model
    - ...and demanding your full attention (if you don't respond at the right time, that part of the conversation is gone, and answering now would derail)
    - resulting in a mix of many intertwined and never complete discussions
  - over time large rooms develop a unproductive culture, degrade to attention seeking (trolling, memes), and ostracize those hoping for productive conversations
+ - fear-of-missing-out
 
 
 Braid Goals
